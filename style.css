@@ -1,0 +1,78 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(to right, purple, lavender);
+    color: #222;
+}
+
+header {
+    background: purple;
+    color: white;
+    padding: 10px 0;
+    text-align: center;
+}
+
+marquee {
+    font-weight: bold;
+    font-size: 16px;
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    background: #a020f0;
+}
+
+nav a {
+    padding: 14px 20px;
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    transition: background 0.3s;
+}
+
+nav a.active {
+    background: darkviolet;
+    border-radius: 5px;
+}
+
+nav a:hover {
+    background: violet;
+    border-radius: 5px;
+}
+
+.container {
+    display: flex;
+    justify-content: space-between;
+    padding: 40px;
+    align-items: center;
+}
+
+.container p {
+    width: 40%;
+    font-size: 18px;
+}
+
+.slider {
+    width: 50%;
+    position: relative;
+}
+
+.slider img {
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+    display: none;
+}
+
+.slider img.active {
+    display: block;
+}
+
+footer {
+    background: purple;
+    color: white;
+    text-align: center;
+    padding: 10px 0;
+    margin-top: 20px;
+}
